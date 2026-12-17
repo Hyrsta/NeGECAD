@@ -1,6 +1,6 @@
 # NeGECAD: Neural Geometry Encoding for CAD Program Reconstruction of Curved Surfaces
 
-**AAAI 2027**
+**AAAI 2027** | [Project page](https://negecad.github.io)
 
 Leonardo, Zhenyang Liu, Xiaodong Ge, Qi Deng, Bin Li, Xiangyang Xue
 
