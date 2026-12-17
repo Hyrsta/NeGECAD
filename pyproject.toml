@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "negecad"
+version = "1.0.0"
+description = "NeGECAD: neural geometry encoding for CAD program reconstruction of curved surfaces"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10,<3.11"
+authors = [
+    { name = "Leonardo" },
+    { name = "Zhenyang Liu" },
+    { name = "Xiaodong Ge" },
+    { name = "Qi Deng" },
+    { name = "Bin Li" },
+    { name = "Xiangyang Xue" },
+]
+# The exact versions of the paper are pinned in requirements.txt. Install them first, then
+# install this package with `pip install --no-deps -e .`.
+dependencies = [
+    "torch==2.3.0",
+    "transformers==4.50.3",
+    "accelerate==0.34.2",
+    "qwen-vl-utils==0.0.10",
+    "numpy==1.26.3",
+    "scipy",
+    "trimesh",
+    "manifold3d",
+    "open3d",
+    "pillow",
+    "safetensors",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.urls]
+Repository = "https://github.com/Hyrsta/NeGECAD"
+
+[tool.setuptools.packages.find]
+include = ["negecad*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]  # zip() without strict=
+
+[tool.ruff.lint.isort]
+known-first-party = ["negecad"]

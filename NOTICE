@@ -1,0 +1,71 @@
+NeGECAD
+Copyright 2026 The NeGECAD Authors (Leonardo, Zhenyang Liu, Xiaodong Ge, Qi Deng, Bin Li,
+Xiangyang Xue; Fudan University)
+
+This product is distributed under the Apache License, Version 2.0. See LICENSE for the full
+license text. It includes work derived from the projects listed below.
+
+--------------------------------------------------------------------------------
+1. cadrille
+--------------------------------------------------------------------------------
+   https://github.com/col14m/cadrille
+   Licensed under the Apache License, Version 2.0.
+
+   The following files are modified copies of cadrille source files, or contain substantial
+   portions of them. Each file carries a notice that states that it was changed, as section
+   4(b) of the license requires.
+
+       negecad/model/generator.py
+       negecad/model/collate.py
+       negecad/model/point_encoder.py
+       negecad/data/cad_recode.py
+       negecad/data/point_cloud.py
+       negecad/evaluation/execution.py
+       negecad/evaluation/metrics.py
+       negecad/evaluation/scoring.py
+       scripts/train.py
+       scripts/generate.py
+       scripts/evaluate.py
+
+   Summary of the changes: a mesh input (mesh latent tokens from the tokenizer in
+   negecad/tokenizer/), with its dataset modes and batch collation; seeded input sampling and
+   seeded scoring; run provenance records; a PyTorch3D renderer for the multi-view images
+   (negecad/data/rendering.py) that follows the view protocol of cadrille; and a new package
+   layout.
+
+--------------------------------------------------------------------------------
+2. Hugging Face Transformers
+--------------------------------------------------------------------------------
+   https://github.com/huggingface/transformers
+   Copyright The HuggingFace Inc. team. All rights reserved.
+   Licensed under the Apache License, Version 2.0.
+
+   NeGECADModel.forward in negecad/model/generator.py places the vision-tower output in the
+   input embeddings in the same way as the Qwen2-VL model code of Transformers, and then calls
+   that code. The file carries an attribution notice.
+
+--------------------------------------------------------------------------------
+3. 3DShape2VecSet
+--------------------------------------------------------------------------------
+   https://github.com/1zb/3DShape2VecSet
+
+   The architecture of the mesh tokenizer (negecad/tokenizer/encoder.py and
+   negecad/tokenizer/decoder.py) follows 3DShape2VecSet. See that repository for its license
+   terms.
+
+--------------------------------------------------------------------------------
+4. CAD-Recode
+--------------------------------------------------------------------------------
+   https://github.com/filaPro/cad-recode
+   The CAD-Recode code is licensed under the Apache License, Version 2.0.
+
+   The CAD-Recode dataset (cad-recode-v1.5) is distributed under its own terms, which are not
+   the terms of the code. No dataset is included in this repository.
+
+--------------------------------------------------------------------------------
+5. Datasets and model weights
+--------------------------------------------------------------------------------
+   This repository includes no datasets and no model weights. The CAD-Recode corpus, the
+   DeepCAD and Fusion360 test sets and the Qwen2-VL-2B-Instruct checkpoint are each subject to
+   the license or terms of use of their distributor. Obtain each from its source and follow
+   its terms.

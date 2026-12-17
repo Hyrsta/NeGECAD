@@ -1,0 +1,61 @@
+# Citation metadata (CFF 1.2.0).
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "NeGECAD: Neural Geometry Encoding for CAD Program Reconstruction of Curved Surfaces"
+abstract: >-
+  Reference implementation of NeGECAD, a neural geometry encoding for CAD program
+  reconstruction. A mesh tokenizer compresses 8,192 attributed surface samples into
+  256 mesh latent tokens via a fixed bank of learned queries and a self-attention
+  stack, pretrained self-supervised by occupancy classification on CAD meshes with no
+  ground-truth CAD programs. The frozen tokens condition a Qwen2-VL-2B generator that
+  emits executable CadQuery programs.
+type: software
+license: Apache-2.0
+authors:
+  - name: "Leonardo"
+    affiliation: "Fudan University"
+  - family-names: "Liu"
+    given-names: "Zhenyang"
+    affiliation: "Fudan University"
+  - family-names: "Ge"
+    given-names: "Xiaodong"
+    affiliation: "Fudan University"
+  - family-names: "Deng"
+    given-names: "Qi"
+    affiliation: "Fudan University"
+  - family-names: "Li"
+    given-names: "Bin"
+    affiliation: "Fudan University"
+  - family-names: "Xue"
+    given-names: "Xiangyang"
+    affiliation: "Fudan University"
+keywords:
+  - CAD program reconstruction
+  - reverse engineering
+  - mesh tokenization
+  - occupancy pretraining
+  - vision-language models
+  - CadQuery
+preferred-citation:
+  type: conference-paper
+  title: "NeGECAD: Neural Geometry Encoding for CAD Program Reconstruction of Curved Surfaces"
+  year: 2027
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)"
+  authors:
+    - name: "Leonardo"
+      affiliation: "Fudan University"
+    - family-names: "Liu"
+      given-names: "Zhenyang"
+      affiliation: "Fudan University"
+    - family-names: "Ge"
+      given-names: "Xiaodong"
+      affiliation: "Fudan University"
+    - family-names: "Deng"
+      given-names: "Qi"
+      affiliation: "Fudan University"
+    - family-names: "Li"
+      given-names: "Bin"
+      affiliation: "Fudan University"
+    - family-names: "Xue"
+      given-names: "Xiangyang"
+      affiliation: "Fudan University"
